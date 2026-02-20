@@ -1,4 +1,4 @@
-# 📄 INOVA J.M.C. - Sistema de Impresiones
+# 📄 INNOVA J.M.C. - Sistema de Impresiones
 
 <div align="center">
 
@@ -82,7 +82,7 @@ Sistema de Impresiones
 **Versión:** 3.0.0  
 
 Este proyecto es **propietario**. El código fuente no está disponible públicamente.  
-**© INOVA J.M.C. - Todos los derechos reservados.**
+**© INNOVA J.M.C. - Todos los derechos reservados.**
 
 ---
 
