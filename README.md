@@ -52,7 +52,7 @@ El sistema permite cargar archivos PDF, detectar automáticamente color, cobertu
 
 | Reportes | Configuración | Vista móvil |
 |----------|---------------|-------------|
-| ![Reportes](screenshots/04-reportes.png) | ![Configuración](screenshots/05-configuracion.png) | ![Vista móvil](screenshots/06-movil.png) |
+| ![Reportes](screenshots/04-reportes.png) | ![Configuración](screenshots/05-configuracion.png) | 
 
 | Extra 1 | Extra 2 | Extra 3 |
 |---------|---------|---------|
