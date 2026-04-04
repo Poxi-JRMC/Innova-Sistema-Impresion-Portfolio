@@ -40,7 +40,7 @@ El sistema permite cargar archivos PDF, detectar automáticamente color, cobertu
 - **Backend:** FastAPI, SQLAlchemy, PyMuPDF (análisis PDF), ReportLab (generación PDF), JWT
 - **Frontend:** React, Material-UI, Vite, Recharts, Axios
 - **Base de datos:** SQLite (desarrollo) / PostgreSQL (producción)
-- **Despliegue:** pypinstaller archivo en impresion.exe
+- **Despliegue:** pyinstaller archivo en impresion.exe / Docker 
 
 ---
 
